@@ -1,0 +1,5 @@
+{
+  "name": "Evolução Médica Cardiológica",
+  "description": "Aplicativo para evolução médica diária em UTI e Enfermaria Cardiológica, com gestão de pacientes, exames, prescrições e condutas.",
+  "requestFramePermissions": []
+}
